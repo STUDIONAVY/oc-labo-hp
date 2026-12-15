@@ -1,5 +1,13 @@
 [
   {
+    "id": "18128625815293042",
+    "type": "feed",
+    "img": "/assets/ig/18128625815293042.jpg",
+    "permalink": "https://www.instagram.com/p/Dg90bvdiMn3/",
+    "caption": "【新メニュー】ちょこっとクリーニング✨",
+    "ts": "2026-12-15T10:31:20+0000"
+  },
+  {
     "id": "18108762083565116",
     "type": "reel",
     "img": "/assets/ig/18108762083565116.jpg",
@@ -30,13 +38,5 @@
     "permalink": "https://www.instagram.com/reel/DgM5N62qoVg/",
     "caption": "カビ汚れ対策は、暖房の前に？",
     "ts": "2026-11-26T10:30:49+0000"
-  },
-  {
-    "id": "17920333791467682",
-    "type": "reel",
-    "img": "/assets/ig/17920333791467682.jpg",
-    "permalink": "https://www.instagram.com/reel/DgABPNtDJqH/",
-    "caption": "PR｜機材提供｜HACさま @hac_cleaning",
-    "ts": "2026-11-21T10:30:49+0000"
   }
 ]
