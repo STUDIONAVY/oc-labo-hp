@@ -2,6 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://oc-labo.net/</loc></url>
   <url><loc>https://oc-labo.net/works/</loc></url>
+  <url><loc>https://oc-labo.net/privacy/</loc></url>
   <url><loc>https://oc-labo.net/cancel-policy/</loc></url>
   <url><loc>https://oc-labo.net/works/202611_00087/</loc><lastmod>2026-11-01</lastmod></url>
   <url><loc>https://oc-labo.net/works/202611_00085/</loc><lastmod>2026-11-01</lastmod></url>
@@ -39,7 +40,6 @@
   <url><loc>https://oc-labo.net/works/202606_024/</loc><lastmod>2026-06-01</lastmod></url>
   <url><loc>https://oc-labo.net/works/202606_023/</loc><lastmod>2026-06-01</lastmod></url>
   <url><loc>https://oc-labo.net/works/202606_022/</loc><lastmod>2026-06-01</lastmod></url>
-  <url><loc>https://oc-labo.net/works/202606_021/</loc><lastmod>2026-06-01</lastmod></url>
   <url><loc>https://oc-labo.net/works/202606_020/</loc><lastmod>2026-06-01</lastmod></url>
   <url><loc>https://oc-labo.net/works/202606_018/</loc><lastmod>2026-06-01</lastmod></url>
   <url><loc>https://oc-labo.net/works/202606_017/</loc><lastmod>2026-06-01</lastmod></url>
@@ -79,4 +79,5 @@
   <url><loc>https://oc-labo.net/works/202605_005/</loc><lastmod>2026-05-01</lastmod></url>
   <url><loc>https://oc-labo.net/works/202606_011/</loc><lastmod>2026-06-01</lastmod></url>
   <url><loc>https://oc-labo.net/works/202605_010/</loc><lastmod>2026-05-01</lastmod></url>
+  <url><loc>https://oc-labo.net/works/202606_012/</loc><lastmod>2026-06-01</lastmod></url>
 </urlset>
